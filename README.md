@@ -37,9 +37,9 @@ assumptions before you plant.
 
 ## Watch the walkthrough
 
-[![Play the Season Margin walkthrough: four crops ranked, with the decision view and price basis visible](./docs/screenshots/decision-view.png)](./docs/media/demo-walkthrough.mp4)
+[![Play the Season Margin walkthrough: four crops ranked, with the decision view and price basis visible](./docs/screenshots/decision-view.png)](https://cdn.jsdelivr.net/gh/batestguy/crop-value-predictor@main/docs/media/demo-walkthrough.mp4)
 
-**[Download the walkthrough — MP4, 3.1 MB, 1:04](./docs/media/demo-walkthrough.mp4)**
+**[Download the walkthrough — MP4, 3.1 MB, 1:04](https://github.com/batestguy/crop-value-predictor/raw/main/docs/media/demo-walkthrough.mp4)**
 
 One continuous take of the whole workflow, captioned step by step: set an area,
 add a crop that is not on the list, ask the research assistant for starting
